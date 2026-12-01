@@ -287,3 +287,12 @@ body.has-cosplay-lightbox {
 .home-views-total small { font-size:9px; font-weight:400; }
 .home-views .home-views-caption { font-size:8px; letter-spacing:0; }
 .home-views-preview { font-size:7px; color:var(--ink-soft); }
+
+/* Band thumbnails retain natural framing and open their large image on demand. */
+.band-photo-grid a { display: block; min-width: 0; cursor: zoom-in; }
+.band-photo-grid a:first-child { grid-column: 1 / -1; }
+.band-photo-grid a:focus-visible { outline: 3px solid var(--mint-deep); outline-offset: 3px; }
+.band-photo-grid a img { height: auto; width: 100%; }
+
+/* Display activity records immediately instead of fading in on scroll. */
+.activity-record-grid .reveal { opacity: 1; transform: none; transition: none; }

@@ -14,3 +14,15 @@
 - [안드로이드 저택](./portfolio/portfolio-android-house.pdf)
 - [오퍼레이터 장비 프리셋](./portfolio/portfolio-equipment-preset.pdf)
 - [프란시스와 가위바위보](./portfolio/portfolio-minigame.pdf)
+
+## 이미지 관리
+
+화면에 표시하는 이미지는 `assets/optimized/`의 크기별 WebP를 사용합니다. Activity 상세 화면과 사진 확대 보기는 큰 이미지를 사용하며, 기존 원본 파일은 보존합니다.
+
+이미지를 추가하거나 교체한 뒤 Python과 Pillow가 설치된 환경에서 다음 명령으로 압축본과 `assets/image-variants.js` 목록을 갱신합니다.
+
+```sh
+python3 scripts/optimize-images.py
+```
+
+압축본, 목록 파일, 이미지를 참조하는 코드 변경을 함께 배포해야 합니다. 배포 시 `index.html`에서 변경된 JS/CSS의 버전 쿼리도 갱신합니다.
