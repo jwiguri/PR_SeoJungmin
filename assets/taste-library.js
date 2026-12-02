@@ -7,10 +7,12 @@
  const types=['게임','영화','시리즈·애니','책'];
  let overrides={};try{const v=JSON.parse(localStorage.getItem(key));if(v&&typeof v==='object'&&!Array.isArray(v))overrides=v;}catch{}
  const valid=x=>x&&typeof x.id==='string'&&typeof x.title==='string'&&typeof x.genre==='string'&&types.includes(x.type)&&(x.hours==null||Number.isFinite(x.hours)&&x.hours>=0)&&(x.rating==null||Number.isFinite(x.rating)&&x.rating>=.5&&x.rating<=5);
+ const synced=overrides.__watchaSync;
+ const watchaBase=synced&&synced.profile===archive.profile&&Array.isArray(synced.items)?synced:archive;
  const excludedSeries=new Set(['tEZAYMK','tPVdZWL','tR5xwLE','tRXNAdl','tE3Aba5','tPJZ1Qo']);
  const gameCatalog=new Map([...games,...nintendoGames].map(x=>[x.id,x]));
  for(const x of window.SJ_GAME_ADDITIONS||[])gameCatalog.set(x.id,{...gameCatalog.get(x.id),...x});
- let items=[...archive.items,...gameCatalog.values()].filter(x=>!excludedSeries.has(x.id)&&!overrides[x.id]?.deleted).map(x=>valid(overrides[x.id])?{...x,...overrides[x.id]}:{...x});
+ let items=[...watchaBase.items,...gameCatalog.values()].filter(x=>!excludedSeries.has(x.id)&&!overrides[x.id]?.deleted).map(x=>valid(overrides[x.id])?{...x,...overrides[x.id]}:{...x});
  for(const x of Object.values(overrides))if(valid(x)&&!x.deleted&&!excludedSeries.has(x.id)&&!items.some(y=>y.id===x.id))items.push(x);
  let type='게임',query='',genre='전체 장르',sort='hours',favorite=false,edit=false,editing=null,opener=null;
  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
@@ -58,6 +60,25 @@
  const info=el('details','tl-source-info');info.append(el('summary','','기록과 분류 안내'));
  info.append(el('p','',`왓챠피디아 쥐굴 프로필의 영화 59개·시리즈 243개·책 11개 평가를 ${archive.importedAt}에 가져왔습니다. 별점은 본인 평가이며 실시간 동기화는 아닙니다. 웹툰은 포함하지 않았습니다. 실사 드라마·예능 6개는 목록에서 제외했습니다.`),el('p','','장르는 이 목록을 위한 편집 분류입니다. 일부 작품의 원문 장르는 요청 제한으로 확인하지 못했으며, 편집에서 분류를 바꿀 수 있습니다. ♥는 별점과 별개로 직접 지정합니다. 편집 잠금은 미리보기용이며 서버 인증이 아닙니다. 변경 내용은 완료 · 적용에서 비밀번호 확인 후 이 브라우저에만 저장됩니다.'),link('원본 평가 목록 ↗','https://pedia.watcha.com/ko/users/36lvX0080BvXd/ratings'));
  dialog.append(info);
+ const syncPanel=el('details','tl-source-info'),syncSummary=el('summary','','왓챠 파일로 동기화');syncPanel.append(syncSummary);
+ const syncTime=el('p'),syncStatus=el('p');syncStatus.setAttribute('role','status');
+ let syncBase=watchaBase,pendingSync=null,syncRead=0;
+ function updateSyncTime(){syncTime.textContent='마지막 데이터 기준: '+(syncBase.exportedAt||syncBase.importedAt)+' · 이 브라우저에 저장';}updateSyncTime();
+ syncPanel.append(syncTime,el('p','','최신 JSON 파일을 선택하면 새 작품과 변경된 별점만 비교합니다. 기존 하트·메모·시간·분류는 유지하며, 파일에 없는 작품은 삭제하지 않습니다. 이전 작품의 별점 변경도 확인하려면 전체 평가 목록을 담아 주세요. 프로필에서 자동으로 가져오는 기능은 아닙니다.'));
+ const file=el('input');file.type='file';file.accept='.json,application/json';file.hidden=true;
+ function downloadJSON(data,name){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+ const chooseSync=button('동기화 · JSON 파일 선택',()=>{if(edit){syncStatus.textContent='편집을 완료하거나 취소한 뒤 동기화해 주세요.';return;}file.value='';file.click();});
+ const applySync=button('변경분 적용',()=>{if(!pendingSync||edit)return;const p=pendingSync,nextOverrides={...overrides,__watchaSync:{...p.next,syncedAt:new Date().toISOString()}};
+  for(const x of p.changed)if(valid(nextOverrides[x.id]))nextOverrides[x.id]={...nextOverrides[x.id],rating:x.rating};
+  try{localStorage.setItem(key,JSON.stringify(nextOverrides));}catch{syncStatus.textContent='저장 공간 부족 등으로 적용하지 못했습니다. 기존 기록과 업데이트 시점은 유지됩니다.';return;}
+  overrides=nextOverrides;syncBase=p.next;const changed=new Map(p.changed.map(x=>[x.id,x.rating]));items=items.map(x=>changed.has(x.id)?{...x,rating:changed.get(x.id)}:x);
+  for(const x of p.added)if(!excludedSeries.has(x.id)&&!overrides[x.id]?.deleted&&!items.some(y=>y.id===x.id))items.push(valid(overrides[x.id])?{...x,...overrides[x.id]}:x);
+  syncStatus.textContent=`새 작품 ${p.added.length}개 · 별점 변경 ${p.changed.length}개를 이 브라우저에 적용했습니다. 공개 사이트 전체 반영은 별도 배포가 필요합니다.`;pendingSync=null;applySync.hidden=true;updateSyncTime();renderTabs();refreshGenres();renderList();
+ });applySync.hidden=true;
+ file.onchange=async()=>{const request=++syncRead;pendingSync=null;applySync.hidden=true;const selected=file.files[0];if(!selected)return;try{if(selected.size>10000000)throw Error('10MB 이하 JSON 파일을 선택하세요.');const data=JSON.parse(await selected.text());if(request!==syncRead)return;pendingSync=window.SJ_WATCHA_SYNC.plan(syncBase,data);syncStatus.textContent=`새 작품 ${pendingSync.added.length}개 · 별점 변경 ${pendingSync.changed.length}개. 적용 전에는 기록이 바뀌지 않습니다.`;applySync.hidden=false;}catch(e){if(request===syncRead)syncStatus.textContent='가져오기 실패: '+e.message;}};
+ syncPanel.append(chooseSync,button('현재 목록 JSON 내려받기',()=>downloadJSON({profile:archive.profile,exportedAt:syncBase.exportedAt||syncBase.importedAt,items:syncBase.items},'watcha-archive.json')),applySync,file,syncStatus,el('p','','내려받은 JSON은 입력 양식과 백업입니다. 공식 왓챠 내보내기 파일과 자동 호환되는 형식은 아닙니다. 최신 평가를 채우고 exportedAt을 그 데이터의 기준 시각으로 지정하세요. 별점 삭제는 rating: null로 표시합니다.'));
+ dialog.insertBefore(syncPanel,controls);
+
  function persist(item){overrides[item.id]=item;status.textContent='임시 반영했습니다. 완료 · 적용을 눌러 저장하세요.';}
  function openForm(item){editing=item;fields.title.value=item?.title||'';fields.genre.value='';genrePick.replaceChildren();[...new Set(items.filter(x=>x.type===type).map(x=>x.genre))].sort((a,b)=>a.localeCompare(b,'ko')).forEach(g=>genrePick.append(el('option','',g)));const newOption=el('option','','+ 새 장르 추가');newOption.value='__new';genrePick.append(newOption);if(item)genrePick.value=item.genre;genrePick.onchange();year.value=item?.year||'';month.value=item?.month||'';periodText.textContent=type==='게임'?'플레이 연월':type==='책'?'독서 연월':'시청 연월';poster.value=item?.poster||'';imageSource=item?.imageSource||'';imageRequest++;imageResults.replaceChildren();imageStatus.textContent='';fields.hours.value=type==='게임'?item?.hours??'':item?.durationHours??'';noteInput.value=item?.playNote||'';noteLabel.hidden=type!=='게임';fields.rating.value=item?.rating??3;fields.heart.checked=item?.heart||false;
   fields.hours.parentElement.firstChild.textContent=type==='게임'?'플레이 시간 (시간, 선택)':type==='책'?'독서 시간 (시간, 선택)':'시청 시간 (시간, 선택)';fields.hours.min='0';fields.hours.required=false;fields.rating.parentElement.hidden=type==='게임';fields.rating.disabled=type==='게임';form.hidden=false;fields.title.focus();form.scrollIntoView({block:'nearest'});
@@ -69,7 +90,7 @@
  function refreshGenres(){genres.replaceChildren();const gs=[...new Set(items.filter(x=>x.type===type).map(x=>x.genre))].sort((a,b)=>a.localeCompare(b,'ko'));['전체 장르',...gs].forEach(g=>genres.append(el('option','',g)));if(![...genres.options].some(o=>o.value===genre))genre='전체 장르';genres.value=genre;}
  function renderTabs(){tabs.replaceChildren();types.forEach(t=>{const count=items.filter(x=>x.type===t).length;const b=button(`${t} ${count}`,()=>{type=t;genre='전체 장르';sort=t==='게임'?'hours':'rating';form.hidden=true;renderTabs();refreshGenres();renderList();});b.setAttribute('aria-pressed',String(t===type));tabs.append(b);});
   order.replaceChildren();[[type==='게임'?'hours':'rating',type==='게임'?'플레이 시간순':'내 별점순'],['title','이름순'],['heart','좋아한 작품순']].forEach(([v,t])=>{const o=el('option','',t);o.value=v;order.append(o);});order.value=sort;
-  notice.textContent=type==='게임'?'플레이 시간은 선택 항목입니다. 시간과 엔딩 횟수 등의 메모를 편집할 수 있으며, 추정 시간은 별도로 표시합니다.':'왓챠피디아 평가 313개 · 내 별점과 장르별로 정리한 감상 기록입니다. 하트는 편집에서 직접 지정할 수 있어요.';
+  notice.textContent=type==='게임'?'플레이 시간은 선택 항목입니다. 시간과 엔딩 횟수 등의 메모를 편집할 수 있으며, 추정 시간은 별도로 표시합니다.':'내 별점과 장르별로 정리한 감상 기록입니다. 왓챠 파일로 동기화에서 변경분을 가져올 수 있습니다.';
  }
  function renderList(){list.replaceChildren();let rows=items.filter(x=>x.type===type&&x.title.toLocaleLowerCase().includes(query.toLocaleLowerCase())&&(genre==='전체 장르'||x.genre===genre)&&(!favorite||x.heart));
   const compare=(a,b)=>sort==='title'?a.title.localeCompare(b.title,'ko'):sort==='heart'?Number(b.heart)-Number(a.heart)||(b.rating||b.hours||0)-(a.rating||a.hours||0):sort==='hours'?b.hours-a.hours:(b.rating||0)-(a.rating||0);
@@ -88,7 +109,7 @@
     const name=link(x.title,x.url,'tl-title');if(!name.href)name.removeAttribute('target');copy.append(name,el('small','',x.source==='왓챠피디아'?x.sourceGenres?.length?x.sourceGenres.join(' · '):'원문 장르 미확인':x.source));
     if(x.year){const verb=type==='게임'?'플레이':type==='책'?'독서':'시청';copy.append(el('small','tl-period',`${x.year}년${x.month?' '+Number(x.month)+'월':''} ${verb}`));}if(type!=='게임'&&x.durationHours!=null)copy.append(el('small','tl-period',`${type==='책'?'독서':'시청'} ${x.durationHours}시간`));if(x.imageSource&&/^https:\/\/((ko|en)\.wikipedia\.org|www\.nintendo\.com)\//.test(x.imageSource)){const credit=el('a','tl-image-credit','이미지 출처');credit.href=x.imageSource;credit.target='_blank';credit.rel='noopener noreferrer';copy.append(credit);}
     const timeText=x.hours==null?'시간 미입력':x.hoursEstimated?`약 ${x.hours.toLocaleString('ko-KR')}시간 (추정)`:x.hoursAtLeast||x.source==='Steam 전체 라이브러리'?`${Math.floor(x.hours).toLocaleString('ko-KR')}시간 이상`:`${x.hours.toLocaleString('ko-KR')}시간`;
-    const score=el('span',type==='게임'?'tl-time':'tl-rating',type==='게임'?timeText:`★ ${(x.rating||0).toFixed(1)}`);
+    const score=el('span',type==='게임'?'tl-time':'tl-rating',type==='게임'?timeText:x.rating==null?'평가 없음':`★ ${x.rating.toFixed(1)}`);
     score.setAttribute('aria-label',type==='게임'?`플레이 시간 ${timeText}`:`내 별점 ${x.rating}점`);
     const metric=el('div','tl-metric');metric.append(score);
     if(type==='게임'&&x.playNote)metric.append(el('small','tl-play-note',x.playNote));

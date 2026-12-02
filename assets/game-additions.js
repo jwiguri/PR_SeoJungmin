@@ -416,5 +416,19 @@ window.SJ_GAME_ADDITIONS = [
   {
     "id": "nintendo-animal-crossing",
     "title": "모여봐요 동물의 숲"
+  },
+  {
+    "id": "app-6479970832",
+    "type": "게임",
+    "title": "포켓몬 카드 게임 Pocket",
+    "genre": "카드·수집",
+    "hours": null,
+    "heart": false,
+    "rating": null,
+    "source": "직접 제공한 플레이 목록",
+    "poster": "./assets/game-covers/app-6479970832.webp",
+    "url": "https://apps.apple.com/kr/app/%ED%8F%AC%EC%BC%93%EB%AA%AC-%EC%B9%B4%EB%93%9C-%EA%B2%8C%EC%9E%84-pocket/id6479970832?uo=4",
+    "imageSource": "https://apps.apple.com/kr/app/%ED%8F%AC%EC%BC%93%EB%AA%AC-%EC%B9%B4%EB%93%9C-%EA%B2%8C%EC%9E%84-pocket/id6479970832?uo=4",
+    "originalImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/36/be/cc36be7e-34a8-367e-5ebb-343175027e2a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   }
 ];

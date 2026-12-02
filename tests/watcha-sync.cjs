@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const context={window:{}};vm.runInNewContext(fs.readFileSync('assets/watcha-sync.js','utf8'),context);
+const {plan,profile}=context.window.SJ_WATCHA_SYNC;
+const old={profile,importedAt:'2026-11-10',items:[{id:'m123',title:'영화',type:'영화',rating:3,heart:true,genre:'드라마',playNote:'보존',durationHours:2},{id:'watcha-b123',title:'책',type:'책',rating:4}]};
+const file={profile,exportedAt:'2026-12-01T00:00:00Z',items:[{id:'m123',title:'변경하지 않을 제목',type:'영화',rating:4},{id:'b123',title:'책',type:'책',rating:4},{id:'t123',title:'새 작품',type:'시리즈·애니',rating:5}]};
+const now=Date.parse('2026-12-02T00:00:00Z'),result=plan(old,file,now);
+assert.equal(result.added.length,1);assert.equal(result.changed.length,1);assert.equal(result.next.items[0].heart,true);assert.equal(result.next.items[0].title,'영화');assert.equal(result.next.items[0].playNote,'보존');assert.equal(result.next.items[0].durationHours,2);assert.equal(result.next.items.length,3);
+const again=plan(result.next,file,now);assert.equal(again.added.length+again.changed.length,0);
+assert.throws(()=>plan(result.next,{...file,exportedAt:'2026-11-11'},now));
+assert.throws(()=>plan(old,{...file,items:[file.items[1],{...file.items[1],id:'watcha-b123'}]},now));
+assert.throws(()=>plan(old,{...file,profile:'wrong'},now));
+assert.throws(()=>plan(old,{...file,items:[{...file.items[0],rating:3.2}]},now));
+assert.throws(()=>plan(old,{...file,exportedAt:'2030-01-01'},now));
+assert.throws(()=>plan(old,{...file,exportedAt:old.importedAt},now));
+const removed=plan(old,{...file,items:[{...file.items[0],rating:null}]},now);assert.equal(removed.changed[0].rating,null);assert.equal(removed.next.items.length,2);
+assert.equal(old.items[0].rating,3);console.log('PASS: delta, rating deletion, duplicates, date validation, repeat import and metadata preservation');
