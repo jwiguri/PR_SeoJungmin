@@ -15,3 +15,5 @@ body.taste-open{overflow:hidden}.taste-dialog{position:fixed;inset:0;width:min(8
 .tl-open{padding:13px 22px;min-height:48px;border:1px solid var(--mint-deep,#269d88);border-radius:0;background:var(--mint,#63cbb7);color:var(--ink,#152f3a);font-size:14px;font-weight:700;box-shadow:none;transition:background .15s}.tl-open:hover{background:var(--mint-pale,#dff4ed)}.tl-open:focus-visible{outline:2px solid var(--mint-deep,#269d88);outline-offset:4px}
 
 .tl-open-anime{margin:24px auto 0 0}
+
+.tl-metric{display:grid;gap:5px;text-align:right;max-width:145px;flex-shrink:0}.tl-play-note{font-size:10px;line-height:1.5;color:#788580;overflow-wrap:anywhere;white-space:normal}.tl-estimate-note{font-size:9px;color:#788580}.tl-note-field{margin-top:-3px}.tl-row:has(.tl-time) .tl-poster{object-fit:contain;background:#e7ede6}
