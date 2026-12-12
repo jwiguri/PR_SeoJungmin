@@ -1,9 +1,10 @@
 {
-  "importedAt": "2026-11-10",
+  "importedAt": "2026-12-12",
   "profile": "https://pedia.watcha.com/ko/users/36lvX0080BvXd",
   "counts": {
-    "영화": 59,
-    "시리즈·애니": 243
+    "영화": 68,
+    "시리즈·애니": 245,
+    "책": 12
   },
   "items": [
     {
@@ -15,7 +16,7 @@
         "드라마"
       ],
       "genreBasis": "편집 분류 · 원문 장르 확인됨",
-      "rating": 3.5,
+      "rating": 4,
       "hours": 0,
       "heart": false,
       "poster": "https://an2-img.amz.wtchn.net/image/v2/ZX0KdmHKbvqkhivsPlqFmA.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMM0J2Y0cxNWIzVTRZbXRuTTI1cVpIWXdiVFI0SW4wLndVNXA0TE13a3JZa1BfYzZacXMxaUJvcDMtVkV6VTduZnRja1FycTZrMkk=",
@@ -149,7 +150,7 @@
         "드라마"
       ],
       "genreBasis": "편집 분류 · 원문 장르 확인됨",
-      "rating": 4,
+      "rating": 5,
       "hours": 0,
       "heart": false,
       "poster": "https://an2-img.amz.wtchn.net/image/v2/rwLo0xhpLRgiFl-rArs-Dw.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpZM05EazJNakE1TURNMk56Y3lJbjAudDEtZ19rcnJJQ3dMNkx3dGhaaHZITlFzWlFXb25UWGdLeEZ6MlZWTGlhcw==",
@@ -166,7 +167,7 @@
         "코미디"
       ],
       "genreBasis": "편집 분류 · 원문 장르 확인됨",
-      "rating": 4.5,
+      "rating": 5,
       "hours": 0,
       "heart": false,
       "poster": "https://an2-img.amz.wtchn.net/image/v2/AutduxvMfRW6Hzn48S9nAQ.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpFd01qUXlOemd6TmpnME5qYzFPU0o5Llhqa2xuOWFkQlJqWnV6ZWNSQWlCcXVpTlktWlA3X3BrNWwzMjI1SUFHRlE=",
@@ -357,7 +358,7 @@
         "스릴러"
       ],
       "genreBasis": "편집 분류 · 원문 장르 확인됨",
-      "rating": 2.5,
+      "rating": 2,
       "hours": 0,
       "heart": false,
       "poster": "https://an2-img.amz.wtchn.net/image/v2/RyY_h_usx-Y3OD6-DpqiQA.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpFek9Ua3pNVGN5TWpneE1EZzFOQ0o5Lm9sa2V1VWZuWUNRODlXelRaZmVuc2d5VkFCNWl6NTc3VUJIV1NLN1FBeXM=",
@@ -1306,7 +1307,7 @@
         "로맨스"
       ],
       "genreBasis": "편집 분류 · 원문 장르 확인됨",
-      "rating": 2,
+      "rating": 1,
       "hours": 0,
       "heart": false,
       "poster": "https://an2-img.amz.wtchn.net/image/v2/hCVpgK_QfUASs-YcYMdgBw.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMMk41YUhKNmIzYzJkVzVsY1d0NWFEZGhkbXAzSW4wLjlWZDd0UUI2RVBDTDBFYlV0TG40Q3RBWDNsY1VJUUl6NV9IdVVlQ2VwaDA=",
@@ -5064,6 +5065,158 @@
       "sourceGenres": [],
       "url": "https://pedia.watcha.com/ko/contents/bydl3Bg",
       "poster": "https://an2-img.amz.wtchn.net/image/v2/Bh5RC0z2MSnCaWtQHStPUg.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwySnZiMnN2TkRZd01EVTNOak0wTURJM09UazFNeUo5LnFwOVo2SUFndmt3VUFqbmNnVi1MUWZ5a2R4M0x3Uk9lX3A1SmZlNE03cUU="
+    },
+    {
+      "id": "m533rL5",
+      "title": "미지와의 조우",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 4,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/m533rL5",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/7bhyCvKlXF_WMQLUqIAyxw.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpFMk5EWXlPRGMyTkRJd09EQTFPRGcyTXpjaWZRLndnc0NSeGJXaElYSWRsZXpRSGc2RHUwRmpXY2NiRFZEXzhadjZDOWl6WGM="
+    },
+    {
+      "id": "m85XRAO",
+      "title": "초속 5센티미터",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 4,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/m85XRAO",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/6Qi8Db0OSbv4SyZGVflrfA.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpFMk1USTBNekE1TmprMU1ETXdNamsyTVRjaWZRLmZFbFlUUHJnMElpMG5rZ2JQb2xZR3dJTlVsMTdTaHhrbERJWXJuNlNyNU0="
+    },
+    {
+      "id": "m85X9LW",
+      "title": "이터널 선샤인",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 3.5,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/m85X9LW",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/--g6PcrwcTAJGR-XSp7-PA.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpVM05UUTFOVGN5TXpJM05UZ3dNaUo5LjlDRElwaGlHY01aX1JpSFMzNDZ4M1FDRW0yN003eFNsNnpmUDI5MTlRak0="
+    },
+    {
+      "id": "watcha-boqGkzn",
+      "title": "가호",
+      "type": "책",
+      "genre": "미분류",
+      "rating": 3,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/boqGkzn",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/B0WW_Y3ZDNxkGHihqIbHtQ.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwySnZiMnN2T1RNMU56YzBPVEUxTkRFME1TSjkuRWcxM3E5QXFsamRXSkVjdnBTLUR1eDJZU19xYlJsakgxREpFdVRTdGw2dw=="
+    },
+    {
+      "id": "mWw3244",
+      "title": "폭설",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 2.5,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/mWw3244",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/g1x9B5d4Co2dM0BGR-N1Rw.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpFeU9EQTFNalEzTURFeU5UTXlNRGtpZlEuOUx3dUlhWUcxd0hNbm95cXBSMUpyaTNIeUk5aXhFcUp3Ri13NVQ1aVE4OA=="
+    },
+    {
+      "id": "m5x1r4x",
+      "title": "극장판 마법소녀 마도카☆마기카 <발푸르기스의 회천>",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 3.5,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/m5x1r4x",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/hGYngZpSXMa4CzEk9ZuEOQ.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpJeE56SXdOVE15Tnprd09EY3dJbjAuTFJ0ZkpFcEk5dFdBOFZYbmFvZzJMSDA4N2tRUVNqSDJKeXpLRFJvaGpFbw=="
+    },
+    {
+      "id": "mMO2JAO",
+      "title": "메멘토",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 2.5,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/mMO2JAO",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/ct9Kq1wUc_WGEwB_YAAiNA.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMMjUwZEdSMWEzWnBabnB4WXpCaE9IaHZNekZwSW4wLkE2SDYwTkFUN194dzNTc0pTNExTZjJqSTQ1OGRHSEpxaVdranRzWVZfblk="
+    },
+    {
+      "id": "mWJyBr8",
+      "title": "극장판 마법소녀 마도카 마기카(신편): 반역의 이야기",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 2,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/mWJyBr8",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/kufyKXqGE9K8ZV0Ic6ZQFw.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMMnc0TWpSaVoyWnhjM1JxYUdnM2FXaG1iRGR2SW4wLmVESldZdjFPZy1QQzRLMWZGc19qSkJRSlZ1cUhwQVg2UHNrTnoxbUwwMDQ="
+    },
+    {
+      "id": "tRBBQqR",
+      "title": "마법소녀 마도카☆마기카",
+      "type": "시리즈·애니",
+      "genre": "미분류",
+      "rating": 3,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/tRBBQqR",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/Q4wplPH5XTscowZSv0RzrA.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpFMk56TTFNRFE1TnpVeE56ZzVNemN5TmpZaWZRLmpnS2p2SnBQbWpDYmFjaXZLaGRJVW9nSkZ5QWM1NVBqY2tGVkx6SlY2ODg="
+    },
+    {
+      "id": "mnWJ03d",
+      "title": "아메리칸 뷰티",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 5,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/mnWJ03d",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/qeUpNpYjZqqXyCAO0btxRA.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMM2hqWVdwM1pUZHlkREZyZUhaalptTm1OR2w2SW4wLjBGQ1h2TlhJbnhpY2xlSFBvQlB3S0lNSkdHTWl4Z3g1eU9VZ0E0MHhtd0U="
+    },
+    {
+      "id": "mAd7856",
+      "title": "초록물고기",
+      "type": "영화",
+      "genre": "미분류",
+      "rating": 4,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/mAd7856",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/x5YrqoQaRpaGZBxfTBE6hQ.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMM0IwYkhWMFlYSXhhbTFtWldWNE1qQXdabXhvSW4wLnhmdjFVQm92OEg2ek9jeUFwX1E1V0FoVHR4ZV9neG9kMWpVR2xES0ZUbFE="
+    },
+    {
+      "id": "tPdBvyE",
+      "title": "나나",
+      "type": "시리즈·애니",
+      "genre": "미분류",
+      "rating": 4,
+      "heart": false,
+      "hours": 0,
+      "source": "왓챠피디아",
+      "url": "https://pedia.watcha.com/ko/contents/tPdBvyE",
+      "poster": "https://an2-img.amz.wtchn.net/image/v2/liuAPeMSTI6qENrPlw-ANQ.jpg?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk1qZ3dlRFF3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMMmd5WldWbWJYWjJaV013WXpoaVlXVnZPSEkzSW4wLk9EaUg4TENTcnpnOWZPcVhEbTJUcU5xa2NkWEVmanhLSDF5aHNMb2tNeUE="
     }
+  ],
+  "exportedAt": "2026-12-12",
+  "changedRatingIds": [
+    "m5mYEVG",
+    "m45n9dN",
+    "tR72e7A",
+    "md6Ylry",
+    "mOlpNeO"
   ]
 }

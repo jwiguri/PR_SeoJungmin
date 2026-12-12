@@ -3,7 +3,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-1234148531",
     "type": "게임",
     "title": "소녀전선",
-    "genre": "전략·수집 RPG",
+    "genre": "수집형 RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -17,7 +17,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-1571873795",
     "type": "게임",
     "title": "블루 아카이브",
-    "genre": "수집·RPG",
+    "genre": "수집형 RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -59,7 +59,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-6752642477",
     "type": "게임",
     "title": "명일방주: 엔드필드",
-    "genre": "액션 RPG",
+    "genre": "수집형 RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -73,7 +73,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-1606356401",
     "type": "게임",
     "title": "젠레스 존 제로",
-    "genre": "액션 RPG",
+    "genre": "수집형 RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -87,7 +87,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-950175410",
     "type": "게임",
     "title": "크래시피버",
-    "genre": "퍼즐·RPG",
+    "genre": "수집형 RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -101,7 +101,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-1509450845",
     "type": "게임",
     "title": "쿠키런: 킹덤",
-    "genre": "수집·경영 RPG",
+    "genre": "수집형 RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -115,7 +115,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-479516143",
     "type": "게임",
     "title": "마인크래프트",
-    "genre": "생존·샌드박스",
+    "genre": "생존 / 제작",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -129,7 +129,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-1094591345",
     "type": "게임",
     "title": "Pokémon GO",
-    "genre": "위치 기반·수집 RPG",
+    "genre": "포켓몬 / 수집",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -143,7 +143,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-608808713",
     "type": "게임",
     "title": "쿠키런",
-    "genre": "러닝·액션",
+    "genre": "액션 / 어드벤처 / RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -157,7 +157,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-1533248097",
     "type": "게임",
     "title": "앙상블스타즈!!",
-    "genre": "리듬·육성",
+    "genre": "리듬",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -185,7 +185,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "app-895687962",
     "type": "게임",
     "title": "하얀고양이 프로젝트",
-    "genre": "액션 RPG",
+    "genre": "수집형 RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -199,7 +199,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "steam-1446780",
     "type": "게임",
     "title": "몬스터헌터 라이즈",
-    "genre": "액션 RPG",
+    "genre": "액션 / 어드벤처 / RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -213,7 +213,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "steam-1426210",
     "type": "게임",
     "title": "It Takes Two",
-    "genre": "협동·어드벤처",
+    "genre": "협동 / 퍼즐",
     "hours": 13,
     "heart": false,
     "rating": null,
@@ -230,7 +230,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "steam-413410",
     "type": "게임",
     "title": "단간론파: 희망의 학원과 절망의 고교생",
-    "genre": "추리·비주얼 노벨",
+    "genre": "비주얼노벨 / 퍼즐",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -244,7 +244,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "steam-413420",
     "type": "게임",
     "title": "슈퍼 단간론파 2: 안녕히 절망학원",
-    "genre": "추리·비주얼 노벨",
+    "genre": "비주얼노벨 / 퍼즐",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -258,7 +258,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "steam-310360",
     "type": "게임",
     "title": "쓰르라미 울 적에",
-    "genre": "공포·비주얼 노벨",
+    "genre": "비주얼노벨 / 퍼즐",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -272,7 +272,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "steam-2067780",
     "type": "게임",
     "title": "네가 죽어 -다수결 데스게임-",
-    "genre": "추리·비주얼 노벨",
+    "genre": "비주얼노벨 / 퍼즐",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -286,7 +286,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "nintendo-pokemon-platinum",
     "type": "게임",
     "title": "포켓몬스터Pt 기라티나",
-    "genre": "수집·RPG",
+    "genre": "포켓몬 / 수집",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -300,7 +300,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "nintendo-pokemon-soulsilver",
     "type": "게임",
     "title": "포켓몬스터 소울실버",
-    "genre": "수집·RPG",
+    "genre": "포켓몬 / 수집",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -314,7 +314,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "nintendo-pokemon-y",
     "type": "게임",
     "title": "포켓몬스터 Y",
-    "genre": "수집·RPG",
+    "genre": "포켓몬 / 수집",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -328,7 +328,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "nintendo-zelda-phantom-hourglass",
     "type": "게임",
     "title": "젤다의 전설 몽환의 모래시계",
-    "genre": "액션·어드벤처",
+    "genre": "액션 / 어드벤처 / RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -342,7 +342,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "pc-maplestory",
     "type": "게임",
     "title": "메이플스토리",
-    "genre": "MMORPG",
+    "genre": "액션 / 어드벤처 / RPG",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -356,7 +356,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "fan-pokerogue",
     "type": "게임",
     "title": "포케로그 (PokéRogue)",
-    "genre": "로그라이크·수집 RPG",
+    "genre": "포켓몬 / 수집",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -371,7 +371,7 @@ window.SJ_GAME_ADDITIONS = [
     "id": "mobile-ensemble-stars-original",
     "type": "게임",
     "title": "앙상블스타즈 for kakao",
-    "genre": "아이돌·육성",
+    "genre": "리듬",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -383,45 +383,63 @@ window.SJ_GAME_ADDITIONS = [
   },
   {
     "id": "steam-413150",
-    "title": "스타듀 밸리"
+    "title": "스타듀 밸리",
+    "genre": "생활 / 경영",
+    "heart": true
   },
   {
     "id": "steam-1623730",
-    "title": "팰월드"
+    "title": "팰월드",
+    "genre": "생존 / 제작",
+    "heart": true
   },
   {
     "id": "steam-648800",
-    "title": "래프트"
+    "title": "래프트",
+    "genre": "생존 / 제작",
+    "heart": false
   },
   {
     "id": "steam-582010",
-    "title": "몬스터헌터: 월드"
+    "title": "몬스터헌터: 월드",
+    "genre": "액션 / 어드벤처 / RPG",
+    "heart": false
   },
   {
     "id": "steam-3527290",
-    "title": "PEAK"
+    "title": "PEAK",
+    "genre": "협동 / 퍼즐",
+    "heart": false
   },
   {
     "id": "steam-962130",
-    "title": "Grounded"
+    "title": "Grounded",
+    "genre": "생존 / 제작",
+    "heart": false
   },
   {
     "id": "steam-239030",
-    "title": "Papers, Please"
+    "title": "Papers, Please",
+    "genre": "비주얼노벨 / 퍼즐",
+    "heart": false
   },
   {
     "id": "steam-2868840",
-    "title": "Slay the Spire 2"
+    "title": "Slay the Spire 2",
+    "genre": "전략 / 덱빌딩",
+    "heart": false
   },
   {
     "id": "nintendo-animal-crossing",
-    "title": "모여봐요 동물의 숲"
+    "title": "모여봐요 동물의 숲",
+    "genre": "생활 / 경영",
+    "heart": false
   },
   {
     "id": "app-6479970832",
     "type": "게임",
     "title": "포켓몬 카드 게임 Pocket",
-    "genre": "카드·수집",
+    "genre": "포켓몬 / 수집",
     "hours": null,
     "heart": false,
     "rating": null,
@@ -430,5 +448,172 @@ window.SJ_GAME_ADDITIONS = [
     "url": "https://apps.apple.com/kr/app/%ED%8F%AC%EC%BC%93%EB%AA%AC-%EC%B9%B4%EB%93%9C-%EA%B2%8C%EC%9E%84-pocket/id6479970832?uo=4",
     "imageSource": "https://apps.apple.com/kr/app/%ED%8F%AC%EC%BC%93%EB%AA%AC-%EC%B9%B4%EB%93%9C-%EA%B2%8C%EC%9E%84-pocket/id6479970832?uo=4",
     "originalImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/36/be/cc36be7e-34a8-367e-5ebb-343175027e2a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+  },
+  {
+    "id": "steam-578080",
+    "genre": "배틀로얄 / 슈팅",
+    "heart": false
+  },
+  {
+    "id": "steam-1621690",
+    "genre": "생존 / 제작",
+    "heart": false
+  },
+  {
+    "id": "steam-105600",
+    "genre": "생존 / 제작",
+    "heart": false
+  },
+  {
+    "id": "steam-322330",
+    "genre": "생존 / 제작",
+    "heart": false
+  },
+  {
+    "id": "nintendo-pokopia",
+    "genre": "생활 / 경영",
+    "heart": false
+  },
+  {
+    "id": "steam-1868140",
+    "genre": "생활 / 경영",
+    "heart": false
+  },
+  {
+    "id": "nintendo-bandle-tale",
+    "genre": "생활 / 경영",
+    "heart": false
+  },
+  {
+    "id": "nintendo-game-dev-story",
+    "genre": "생활 / 경영",
+    "heart": false
+  },
+  {
+    "id": "steam-524220",
+    "genre": "액션 / 어드벤처 / RPG",
+    "heart": true
+  },
+  {
+    "id": "nintendo-song-of-nunu",
+    "genre": "액션 / 어드벤처 / RPG",
+    "heart": false
+  },
+  {
+    "id": "nintendo-zelda-botw",
+    "genre": "액션 / 어드벤처 / RPG",
+    "heart": false
+  },
+  {
+    "id": "nintendo-mario-odyssey",
+    "genre": "액션 / 플랫포머",
+    "heart": false
+  },
+  {
+    "id": "nintendo-kirby-return",
+    "genre": "액션 / 플랫포머",
+    "heart": false
+  },
+  {
+    "id": "steam-2187220",
+    "genre": "비주얼노벨 / 퍼즐",
+    "heart": false
+  },
+  {
+    "id": "steam-787480",
+    "genre": "비주얼노벨 / 퍼즐",
+    "heart": true
+  },
+  {
+    "id": "steam-3101040",
+    "genre": "비주얼노벨 / 퍼즐",
+    "heart": true
+  },
+  {
+    "id": "nintendo-legends-arceus",
+    "genre": "포켓몬 / 수집",
+    "heart": false
+  },
+  {
+    "id": "nintendo-legends-za",
+    "genre": "포켓몬 / 수집",
+    "heart": false
+  },
+  {
+    "id": "nintendo-pokemon-scarlet",
+    "genre": "포켓몬 / 수집",
+    "heart": false
+  },
+  {
+    "id": "nintendo-pokemon-sword",
+    "genre": "포켓몬 / 수집",
+    "heart": false
+  },
+  {
+    "id": "steam-728880",
+    "genre": "협동 / 퍼즐",
+    "heart": false
+  },
+  {
+    "id": "steam-477160",
+    "genre": "협동 / 퍼즐",
+    "heart": false
+  },
+  {
+    "id": "steam-1966720",
+    "genre": "협동 / 퍼즐",
+    "heart": false
+  },
+  {
+    "id": "nintendo-part-time-ufo",
+    "genre": "협동 / 퍼즐",
+    "heart": false
+  },
+  {
+    "id": "steam-2644470",
+    "genre": "협동 / 퍼즐",
+    "heart": false
+  },
+  {
+    "id": "nintendo-layton-curious-village",
+    "title": "레이튼 교수와 이상한 마을",
+    "genre": "비주얼노벨 / 퍼즐",
+    "type": "게임",
+    "hours": null,
+    "heart": false,
+    "rating": null,
+    "source": "직접 제공한 플레이 목록",
+    "poster": "./assets/game-covers/nintendo-layton-curious-village.webp",
+    "url": "https://www.layton.jp/fushigi/",
+    "imageSource": "https://www.layton.jp/fushigi/",
+    "originalImage": "https://www.layton.jp/fushigi/img/top/img_top.jpg"
+  },
+  {
+    "id": "steam-3384600",
+    "title": "레이튼 교수와 증기의 신세계",
+    "genre": "비주얼노벨 / 퍼즐",
+    "type": "게임",
+    "hours": null,
+    "heart": false,
+    "rating": null,
+    "source": "직접 제공한 플레이 목록",
+    "poster": "./assets/game-covers/steam-3384600.webp",
+    "url": "https://store.steampowered.com/app/3384600/",
+    "imageSource": "https://store.steampowered.com/app/3384600/",
+    "originalImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/8f69a6db79db0453dbd51dbca202edbac7a1279b/header_koreana.jpg?t=1796829310"
+  },
+  {
+    "id": "nintendo-zelda-ocarina",
+    "title": "젤다의 전설 시간의 오카리나",
+    "genre": "액션 / 어드벤처 / RPG",
+    "type": "게임",
+    "hours": null,
+    "heart": false,
+    "rating": null,
+    "source": "직접 제공한 플레이 목록",
+    "poster": "./assets/game-covers/nintendo-zelda-ocarina.webp",
+    "url": "https://www.nintendo.com/kr/games/switch2/aa9ja/",
+    "imageSource": "https://www.nintendo.com/kr/games/switch2/aa9ja/",
+    "originalImage": "https://www.nintendo.com/kr/games/switch2/aa9ja/sns.png"
   }
 ];

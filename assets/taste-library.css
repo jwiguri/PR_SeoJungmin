@@ -16,4 +16,11 @@ body.taste-open{overflow:hidden}.taste-dialog{position:fixed;inset:0;width:min(8
 
 .tl-open-anime{margin:24px auto 0 0}
 
-.tl-metric{display:grid;gap:5px;text-align:right;max-width:145px;flex-shrink:0}.tl-play-note{font-size:10px;line-height:1.5;color:#788580;overflow-wrap:anywhere;white-space:normal}.tl-estimate-note{font-size:9px;color:#788580}.tl-note-field{margin-top:-3px}.tl-row:has(.tl-time) .tl-poster{object-fit:contain;background:#e7ede6}
+.tl-metric{display:grid;gap:5px;text-align:right;max-width:145px;flex-shrink:0}.tl-play-note{font-size:10px;line-height:1.5;color:#788580;overflow-wrap:anywhere;white-space:normal}.tl-estimate-note{font-size:9px;color:#788580}.tl-note-field{margin-top:-3px}
+
+/* Game cover art uses a consistent square crop, centered and filled vertically. */
+.tl-game .tl-icon{width:64px;height:64px;flex:0 0 64px;border-radius:6px}
+.tl-game .tl-poster{object-fit:cover;object-position:center;background:#e7ede6}
+.tl-game .tl-time{white-space:normal;line-height:1.5;overflow-wrap:anywhere}
+.tl-metric:empty{display:none}
+@media(max-width:740px){.tl-game .tl-icon{width:56px;height:56px;flex-basis:56px}.tl-game .tl-metric{max-width:110px}}
