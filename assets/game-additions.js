@@ -344,12 +344,13 @@ window.SJ_GAME_ADDITIONS = [
     "title": "메이플스토리",
     "genre": "액션 / 어드벤처 / RPG",
     "hours": null,
-    "heart": false,
+    "heart": true,
     "rating": null,
     "source": "직접 제공한 플레이 목록",
     "poster": "./assets/game-covers/pc-maplestory.webp",
     "url": "https://maplestory.nexon.com/",
     "imageSource": "https://maplestory.nexon.com/",
+    "playNote": "루나 · 쥣테(레테 Lv.288) · 유니온 9,108 · 아티팩트 Lv.44 · 전투력 9,852만 · 무릉 72층",
     "originalImage": "https://lwi.nexon.com/maplestory/2026/1119_intro_EFA0504AEC2E9DE0/exception/meta.jpg?v=29936940"
   },
   {
