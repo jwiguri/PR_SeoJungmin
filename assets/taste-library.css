@@ -21,6 +21,7 @@ body.taste-open{overflow:hidden}.taste-dialog{position:fixed;inset:0;width:min(8
 /* Game cover art uses a consistent square crop, centered and filled vertically. */
 .tl-game .tl-icon{width:64px;height:64px;flex:0 0 64px;border-radius:6px}
 .tl-game .tl-poster{object-fit:cover;object-position:center;background:#e7ede6}
+.tl-crop-controls{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:center}.tl-crop-controls input{width:100%}.tl-crop-preview{width:64px;height:64px;overflow:hidden;border-radius:6px;background:#e7ede6}.tl-crop-preview img{width:100%;height:100%;object-fit:cover}
 .tl-game .tl-time{white-space:normal;line-height:1.5;overflow-wrap:anywhere}
 .tl-metric:empty{display:none}
 @media(max-width:740px){.tl-game .tl-icon{width:56px;height:56px;flex-basis:56px}.tl-game .tl-metric{max-width:110px}}

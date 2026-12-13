@@ -15,6 +15,12 @@
  function genre(value,fallback){return genres.includes(value)?value:aliases[value]||aliases[fallback]||(genres.includes(fallback)?fallback:genres[3]);}
  function order(names,items){const counts=new Map();for(const x of items)counts.set(x.genre,(counts.get(x.genre)||0)+1);return [...names].sort((a,b)=>{const ai=priority.indexOf(a),bi=priority.indexOf(b);return (ai<0?99:ai)-(bi<0?99:bi)||(counts.get(b)||0)-(counts.get(a)||0)||a.localeCompare(b,'ko');});}
  function byHours(a,b){return (a.hours==null?1:0)-(b.hours==null?1:0)||(b.hours??0)-(a.hours??0)||a.title.localeCompare(b.title,'ko');}
- function metric(x){const note=(x.playNote||'').trim().replace(/^엔딩\s*(\d+)\s*회\s*(?:봄|완료)?$/,'엔딩 $1회');if(x.hours==null)return {primary:note,secondary:'',estimated:false};const hours=x.hours.toLocaleString('ko-KR',{maximumFractionDigits:1});return {primary:x.hoursEstimated?`약 ${hours}시간`:x.hoursAtLeast||x.source==='Steam 전체 라이브러리'?`${Math.floor(x.hours).toLocaleString('ko-KR')}시간 이상`:`${hours}시간`,secondary:note,estimated:!!x.hoursEstimated};}
+ const endingHours={
+  '포켓몬스터Pt 기라티나':{hours:35,url:'https://videogamescritic.com/game/pokemon-platinum-1000008025'},
+  '포켓몬스터 X':{hours:31,url:'https://gamestimate.com/rankings/longest-games'},
+  '포켓몬스터 샤이닝 펄':{hours:26,url:'https://gamestimate.com/rankings/longest-games'},
+  'It Takes Two':{hours:13,url:'https://www.dekudeals.com/items/it-takes-two'}
+ };
+ function metric(x){const note=(x.playNote||'').trim().replace(/^엔딩\s*(\d+)\s*회\s*(?:봄|완료)?$/,'엔딩 $1회');let hours=x.hours,estimated=!!x.hoursEstimated,source=x.hoursSource;const endings=Number(note.match(/^엔딩\s*(\d+)회$/)?.[1]||0);if(hours==null&&endings&&endingHours[x.title]){hours=endingHours[x.title].hours*endings;estimated=true;source=endingHours[x.title].url;}if(hours==null)return {primary:note,secondary:'',estimated:false};const value=hours.toLocaleString('ko-KR',{maximumFractionDigits:1});return {primary:estimated?`약 ${value}시간`:`${value}시간 이상`,secondary:note,estimated,source};}
  window.SJ_GAME_PRESENTATION={genres,genre,order,byHours,metric};
 })();
