@@ -21,6 +21,6 @@
   '포켓몬스터 샤이닝 펄':{hours:26,url:'https://gamestimate.com/rankings/longest-games'},
   'It Takes Two':{hours:13,url:'https://www.dekudeals.com/items/it-takes-two'}
  };
- function metric(x){const note=(x.playNote||'').trim().replace(/^엔딩\s*(\d+)\s*회\s*(?:봄|완료)?$/,'엔딩 $1회');let hours=x.hours,estimated=!!x.hoursEstimated,source=x.hoursSource;const endings=Number(note.match(/^엔딩\s*(\d+)회$/)?.[1]||0);if(hours==null&&endings&&endingHours[x.title]){hours=endingHours[x.title].hours*endings;estimated=true;source=endingHours[x.title].url;}if(hours==null)return {primary:note,secondary:'',estimated:false};const value=hours.toLocaleString('ko-KR',{maximumFractionDigits:1});return {primary:estimated?`약 ${value}시간`:`${value}시간 이상`,secondary:note,estimated,source};}
+ function metric(x){const note=(x.playNote||'').trim().replace(/^엔딩\s*(\d+)\s*회\s*(?:봄|완료)?$/,'엔딩 $1회');let hours=x.hours,estimated=!!x.hoursEstimated,source=x.hoursSource;const endings=Number(note.match(/^엔딩\s*(\d+)회$/)?.[1]||0);if(hours==null&&endings&&endingHours[x.title]){hours=endingHours[x.title].hours*endings;estimated=true;source=endingHours[x.title].url;}if(hours==null)return {primary:note,secondary:'',estimated:false};const value=hours.toLocaleString('ko-KR',{maximumFractionDigits:1});return {primary:estimated?`약 ${value}시간`:`${Math.floor(hours).toLocaleString('ko-KR')}시간 이상`,secondary:note,estimated,source};}
  window.SJ_GAME_PRESENTATION={genres,genre,order,byHours,metric};
 })();
